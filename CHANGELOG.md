@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## [4.10.0](https://github.com/VerifiedJoseph/ntfy-php-library/releases/tag/v4.10.0) - 2026-12-03
+
+- Added support for guzzlehttp/guzzle version 8 alongside version 7 ([`2300b12`](https://github.com/VerifiedJoseph/ntfy-php-library/commit/2300b1252bd8baaecf5b6075afb26be670a1bb6e))
+- Updated guzzlehttp/guzzle from 7.16.1 to 7.17.0 ([`621c92e`](https://github.com/VerifiedJoseph/ntfy-php-library/commit/621c92e071403a5eb4ea64cc6051485f3072c59f))
+
 ## [4.9.0](https://github.com/VerifiedJoseph/ntfy-php-library/releases/tag/v4.9.0) - 2026-11-03
 
 - Added support for scheduled message time zones ([`e5cf339`](https://github.com/VerifiedJoseph/ntfy-php-library/commit/e5cf339391fe2c6d1df00392cc04d72af375d5da))
